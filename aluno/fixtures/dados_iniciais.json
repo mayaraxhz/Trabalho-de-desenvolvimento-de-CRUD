@@ -1,0 +1,107 @@
+[
+  {
+    "model": "aluno.estado",
+    "pk": 1,
+    "fields": {
+      "sigla_estado": "RN"
+    }
+  },
+  {
+    "model": "aluno.estado",
+    "pk": 2,
+    "fields": {
+      "sigla_estado": "SP"
+    }
+  },
+  {
+    "model": "aluno.estado",
+    "pk": 3,
+    "fields": {
+      "sigla_estado": "RJ"
+    }
+  },
+  {
+    "model": "aluno.estado",
+    "pk": 4,
+    "fields": {
+      "sigla_estado": "MG"
+    }
+  },
+  {
+    "model": "aluno.estado",
+    "pk": 5,
+    "fields": {
+      "sigla_estado": "BA"
+    }
+  },
+  {
+    "model": "aluno.curso",
+    "pk": 1,
+    "fields": {
+      "nome": "Informática"
+    }
+  },
+  {
+    "model": "aluno.curso",
+    "pk": 2,
+    "fields": {
+      "nome": "Eletrotécnica"
+    }
+  },
+  {
+    "model": "aluno.curso",
+    "pk": 3,
+    "fields": {
+      "nome": "Mecânica"
+    }
+  },
+  {
+    "model": "aluno.curso",
+    "pk": 4,
+    "fields": {
+      "nome": "Química"
+    }
+  },
+  {
+    "model": "aluno.curso",
+    "pk": 5,
+    "fields": {
+      "nome": "Edificações"
+    }
+  },
+  {
+    "model": "aluno.curso",
+    "pk": 6,
+    "fields": {
+      "nome": "Administração"
+    }
+  },
+  {
+    "model": "aluno.curso",
+    "pk": 7,
+    "fields": {
+      "nome": "Logística"
+    }
+  },
+  {
+    "model": "aluno.curso",
+    "pk": 8,
+    "fields": {
+      "nome": "Alimentos"
+    }
+  },
+  {
+    "model": "aluno.curso",
+    "pk": 9,
+    "fields": {
+      "nome": "Meio Ambiente"
+    }
+  },
+  {
+    "model": "aluno.curso",
+    "pk": 10,
+    "fields": {
+      "nome": "Redes de Computadores"
+    }
+  }
+]

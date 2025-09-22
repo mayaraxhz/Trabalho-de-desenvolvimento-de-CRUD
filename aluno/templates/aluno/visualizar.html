@@ -1,0 +1,36 @@
+{% extends 'base.html' %}
+
+{% block center %}
+
+    <h2>Detalhes do Aluno</h2>
+    
+    <table class="table table-bordered">
+        <tr>
+        <th>Nome Completo</th>
+        <td>{{ aluno.nome_completo }}</td>
+        </tr>
+        <tr>
+        <th>CPF</th>
+        <td>{{ aluno.cpf }}</td>
+        </tr>
+        <tr>
+        <th>Curso</th>
+        <td>{{ aluno.curso }}</td>
+        </tr>
+        <tr>
+        <th>Matrícula</th>
+        <td>{{ aluno.matricula }}</td>
+        </tr>
+        <tr>
+        <th>Série</th>
+        <td>{{ aluno.serie }}</td>
+        </tr>
+        <tr>
+        <th>Turno</th>
+        <td>{{ aluno.turno }}</td>
+        </tr>
+    </table>
+    
+    <a href="{% url 'aluno_listar' %}" class="btn btn-secondary">Voltar à Lista</a>
+
+{% endblock %}

@@ -1,0 +1,118 @@
+{% extends 'base.html' %}
+
+{% block center %}
+    <form method="post" enctype="multipart/form-data">
+        {% csrf_token %}
+
+        <h2>Informações pessoais</h2>
+
+        <div class="mb-3">
+            <label for="nome" class="form-label">Nome completo *</label>
+            {{ form.nome_completo }}
+        </div>
+
+        <div class="mb-3">
+            <label for="data_nascimento" class="form-label">Data de nascimento *</label>
+            {{ form.data_nascimento }}
+        </div>
+
+        <div class="mb-3">
+            <label for="cpf" class="form-label">CPF *</label>
+            {{ form.cpf}}
+        </div>
+
+        <div class="mb-3">
+            <label for="rg" class="form-label">RG</label>
+            {{ form.rg }}
+        </div>
+
+        <div class="mb-3">
+            <label for="sexo" class="form-label">Sexo *</label>
+            {{ form.sexo }}
+        </div>
+
+        <h2>Informações para contato</h2>
+
+        <div class="mb-3">
+            <label for="email" class="form-label">Email *</label>
+            {{ form.email}}
+        </div>
+
+        <div class="mb-3">
+            <label for="telefone" class="form-label">Telefone *</label>
+            {{ form.telefone }}
+        </div>
+
+        <div class="mb-3">
+            <label for="telefone_emergencia" class="form-label">Telefone de Emergência</label>
+            {{ form.telefone_emergencia }}
+        </div>
+
+        <h2>Endereço</h2>
+
+        <div class="mb-3">
+            <label for="cep" class="form-label">Cep *</label>
+            {{ form.cep }}
+        </div>
+
+         <div class="mb-3">
+            <label for="endereco" class="form-label">Endereço *</label>
+            {{ form.endereco}}
+        </div>
+
+        <div class="mb-3">
+            <label for="numero" class="form-label">Número *</label>
+            {{ form.numero}}
+        </div>
+
+        <div class="mb-3">
+            <label for="complemento" class="form-label">Complemento</label>
+            {{ form.complemento }}
+        </div>
+
+        <div class="mb-3">
+            <label for="bairro" class="form-label">Bairro *</label>
+            {{ form.bairro }}
+        </div>
+
+        <div class="mb-3">
+            <label for="cidade" class="form-label">Cidade *</label>
+            {{ form.cidade }}
+        </div>
+
+        <div class="mb-3">
+            <label for="estado" class="form-label">Estado *</label>
+            {{ form.estado }}
+        </div>
+
+        <h2>Informações acadêmicas</h2>
+
+        <div class="mb-3">
+            <label for="matricula" class="form-label">Matricula *</label>
+            {{ form.matricula }}
+        </div> 
+
+        <div class="mb-3">
+            <label for="curso" class="form-label">Curso *</label>
+            {{ form.curso }}
+        </div> 
+
+         <div class="mb-3">
+            <label for="serie" class="form-label">Série *</label>
+            {{ form.serie }}
+        </div> 
+
+        <div class="mb-3">
+            <label for="turno" class="form-label">Turno *</label>
+            {{ form.turno}}
+        </div> 
+
+        <div class="mb-3">
+            <label for="observacoes" class="form-label">Observações</label>
+            {{ form.observacoes}}
+        </div> 
+
+        <button type="reset" class="btn">Resetar</button>
+        <button type="submit" class="btn btn-primary">Enviar</button>
+    </form>
+{% endblock %}
